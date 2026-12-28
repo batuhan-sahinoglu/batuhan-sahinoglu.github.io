@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fizzy Camera: Support and Privacy</title>
+<link rel="icon" href="fizzy.png">
+<style>
+:root { color-scheme: light dark; --paper: #FBF7F1; --card: #fff; --ink: #1E1912; --soft: #6F665A; --link: #B8650F; }
+@media (prefers-color-scheme: dark) { :root { --paper: #0E0C0A; --card: #1C1915; --ink: #F6F1EA; --soft: #A89E90; --link: #F5B451; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 -apple-system, system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; gap: 16px; align-items: center; margin: 24px 0; }
+header img { width: 72px; height: 72px; border-radius: 16px; }
+h1 { font-size: 28px; line-height: 1.15; margin: 0; } h2 { font-size: 22px; margin: 48px 0 12px; } h3 { font-size: 17px; margin: 24px 0 4px; }
+p, ul { margin: 8px 0; } ul { padding-left: 20px; } a { color: var(--link); } .date, nav { color: var(--soft); }
+details { background: var(--card); border-radius: 16px; padding: 14px 18px; margin: 10px 0; } summary { font-weight: 600; cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#support">Support</a> · <a href="#privacy">Privacy policy</a></nav>
+<header><img src="fizzy.png" alt=""><h1>Fizzy Camera</h1></header>
+
+<section id="support">
+<h2>Support</h2>
+<p>A question, a bug or an idea? Write to <strong><a href="mailto:cupertiny@gmail.com">cupertiny@gmail.com</a></strong>.</p>
+<details><summary>How do I restore my purchase?</summary><p>Open Settings (the gear on the camera screen) and tap <strong>Restore purchases</strong> under Purchases. Use the same Apple Account you subscribed with.</p></details>
+<details><summary>How do I cancel my subscription?</summary><p>In Fizzy, open Settings and tap <strong>Manage subscription</strong>, or go to iPhone Settings &gt; your name &gt; Subscriptions. Cancel at least 24 hours before the renewal date so you are not charged for the next period.</p></details>
+<details><summary>Will I be charged after the free trial?</summary><p>The yearly plan starts with a 7-day free trial. If you don't cancel at least 24 hours before the trial ends, the yearly subscription starts automatically.</p></details>
+<details><summary>A photo I shot with a Pro look is locked. What happens?</summary><p>It's kept as a draft. When you unlock Fizzy Pro, it's saved in full quality automatically.</p></details>
+<details><summary>Why can't Fizzy see my photo library?</summary><p>Fizzy only adds photos to your library and uses the system picker when you import, so it never needs full access to your photos.</p></details>
+<details><summary>Does Fizzy add a watermark?</summary><p>No, never.</p></details>
+<details><summary>Will I lose my photos if I delete the app?</summary><p>Photos you saved to your library stay there. Drafts, edits and recipes inside Fizzy are kept only on your device and are deleted with the app.</p></details>
+<p>Terms of Use: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard license agreement</a></p>
+</section>
+
+<section id="privacy">
+<h2>Privacy policy</h2>
+<p class="date">Last updated: December 28, 2026</p>
+<p>Fizzy Camera is made by Cupertiny. This policy explains what happens to your information when you use the app.</p>
+
+<h3>The short version</h3>
+<p>Your photos and videos never leave your device unless you share them yourself. There is no account, no advertising and no tracking. To improve the app we collect anonymous usage statistics and crash reports, and you can turn usage statistics off.</p>
+
+<h3>Photos, videos and the camera</h3>
+<ul>
+<li>The camera and microphone are used only to take the photos and videos you capture.</li>
+<li>Fizzy has add-only access to your photo library: it can save new photos and videos there, but it cannot see what is already in your library.</li>
+<li>When you import, you choose photos with the system picker. Fizzy only receives the photos you select.</li>
+<li>Photos, edits, drafts and saved recipes are processed and stored on your device. We never receive them.</li>
+<li>If you turn on <strong>Keep location info</strong>, the location stays in the saved photo's metadata in your library. It is not sent to us.</li>
+</ul>
+
+<h3>Anonymous usage statistics</h3>
+<p>We use PostHog, hosted in the European Union, to understand which features are used, for example which screens are opened, which filters and tools are chosen, whether a photo was exported and which plan is active. Along with these events PostHog receives the app version, device model, iOS version and a random identifier created by the app. It is not linked to your name, email or Apple Account. Your IP address is used during the connection and may be used to estimate your country. We never send photos, videos, recipe names or other text you type.</p>
+<p>You can turn this off any time in Settings &gt; <strong>Share usage data</strong>.</p>
+
+<h3>Crash reports</h3>
+<p>We use Sentry to find and fix crashes and slowdowns. When the app crashes or something goes wrong, Sentry receives a technical report: the error and where it happened in the code, the app version, device model, iOS version and the last steps in the app before the problem (for example a screen change or the ID of the chosen filter). Reports contain no photos and no personal data.</p>
+
+<h3>Recipe codes</h3>
+<p>If you create a share code for a recipe, the recipe's name and settings are stored with Supabase, hosted in the European Union, so that anyone with the code can open it. The app uses an anonymous session for this; no account or contact details are involved. Don't put personal information in a recipe name you share.</p>
+
+<h3>Purchases</h3>
+<p>Subscriptions are processed by Apple through the App Store. We never see your name or payment details. The app only checks with Apple whether your subscription is active.</p>
+
+<h3>What we don't do</h3>
+<p>We don't sell or rent data, show adverts, track you across other companies' apps or websites, or use the advertising identifier.</p>
+
+<h3>Service providers</h3>
+<ul>
+<li>PostHog, usage statistics: <a href="https://posthog.com/privacy">privacy policy</a></li>
+<li>Sentry, crash reports: <a href="https://sentry.io/privacy/">privacy policy</a></li>
+<li>Supabase, recipe codes: <a href="https://supabase.com/privacy">privacy policy</a></li>
+</ul>
+<p>They process the data only on our behalf. Statistics and crash reports are kept only as long as they are useful for improving the app, and no longer than 24 months.</p>
+
+<h3>Children</h3>
+<p>Fizzy is made for a general audience and is not directed at children under 13.</p>
+
+<h3>Your rights and contact</h3>
+<p>Depending on where you live, you may have the right to access, correct or delete personal data, or to object to its use. The data we receive is anonymous, but we are glad to help: <a href="mailto:cupertiny@gmail.com">cupertiny@gmail.com</a>. If this policy changes, the new version appears here with a new date.</p>
+</section>
+</main>
+</body>
+</html>
